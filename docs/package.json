@@ -20,7 +20,7 @@
   "license": "MIT",
   "devDependencies": {
     "linkinator": "8.1.0",
-    "puppeteer-core": "25.16.0",
+    "puppeteer-core": "25.19.0",
     "vitepress": "1.6.4"
   },
   "overrides": {
